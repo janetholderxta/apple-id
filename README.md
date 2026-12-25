@@ -81,4 +81,4 @@
 
 ---
 
-全球Apple ID, 美区Apple ID, 港区Apple ID, 日区Apple ID, 韩区Apple ID, 苹果账号购买, 独享老密保号, App Store下载, 星域ID
+全球Apple ID, 美区Apple ID, 港区Apple ID, 日区Apple ID, 韩区Apple ID, 苹果账号购买, 独享老密保号, App Store下载, 免费共享账号, 共享Apple ID, 苹果共享号, 星域ID
